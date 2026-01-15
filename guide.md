@@ -1,3 +1,20 @@
+source: https://x.com/alexlitreev/status/2011736520647143604
+
+Группа Sentinel в Telegram (на английском):
+https://t.me/SentinelP2P
+
+Скачать Antigravity:
+https://antigravity.google
+
+Ссылка на коллекцию Postman:
+https://gist.github.com/alxdrlitreev/8a07c3686bb6d69633c6823b1a1e9d0e
+
+Ссылка на получение ключа (токена) для API:
+https://developer.norselabs.io (нужно создать учётную запись)
+
+Ссылка на GitHub-репозиторий:
+https://github.com/alxdrlitreev/example-vpn-windows
+
 # Создание VPN-приложения с помощью AI-кодинга: Подробный гайд
 
 > Полное руководство по созданию функционального VPN-приложения без написания кода вручную
